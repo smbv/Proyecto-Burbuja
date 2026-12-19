@@ -736,7 +736,6 @@ Color TraceRay(Vector3 O, Vector3 D, double t_min, double t_max, int recursion_d
 
 
 // IMAGEN (REUTILIZADA DEL RASTERIZADOR DE CLASE)
-.
 // Guarda los pixeles en memoria (framebuffer) en lugar de dibujarlos con SetPixel.
 // Unica adaptacion: usa la Color del raytracer (int r,g,b) en vez de uint8_t;
 // los valores ya llegan recortados a [0,255] por TraceRay.
